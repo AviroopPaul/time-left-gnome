@@ -1,0 +1,8 @@
+{
+    "uuid": "time-left@local",
+    "name": "Time Left",
+    "description": "Shows percentage of year, month, and week remaining on the top bar",
+    "version": 1,
+    "shell-version": ["45", "46", "47", "48"],
+    "settings-schema": "org.gnome.shell.extensions.time-left"
+}

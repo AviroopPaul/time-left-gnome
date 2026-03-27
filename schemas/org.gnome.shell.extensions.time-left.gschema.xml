@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.time-left" path="/org/gnome/shell/extensions/time-left/">
+    <key name="position" type="s">
+      <default>'center'</default>
+      <summary>Panel position</summary>
+      <description>Where to place the indicator: 'left', 'center', or 'right'</description>
+    </key>
+    <key name="font-size" type="i">
+      <default>15</default>
+      <summary>Font size</summary>
+      <description>Font size in pixels for the panel label</description>
+    </key>
+  </schema>
+</schemalist>
